@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Smith",
+    "role": "Director",
+    "location": "Los Angeles",
+    "rating": 4.8,
+    "verified": true,
+    "bio": "Experienced Director with 10+ years in the industry. Known for visually striking narratives and award-winning commercials. Alice has directed over 40 feature films and has worked with top Hollywood studios.",
+    "profileImage": "https://randomuser.me/api/portraits/women/44.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Bob Johnson",
+    "role": "Assistant Director",
+    "location": "New York",
+    "rating": 4.5,
+    "verified": true,
+    "bio": "Assistant Director specializing in commercials and short films. Bob brings exceptional organizational skills to every set, ensuring smooth production from pre-production to wrap.",
+    "profileImage": "https://randomuser.me/api/portraits/men/32.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Carol Lee",
+    "role": "Director",
+    "location": "Chicago",
+    "rating": 4.2,
+    "verified": true,
+    "bio": "Award-winning Director with a passion for storytelling. Carol has a distinctive visual style that blends realism with cinematic beauty, recognized at multiple international film festivals.",
+    "profileImage": "https://randomuser.me/api/portraits/women/68.jpg"
+  },
+  {
+    "id": 4,
+    "name": "David Patel",
+    "role": "Cinematographer",
+    "location": "Los Angeles",
+    "rating": 4.9,
+    "verified": true,
+    "bio": "Award-winning Cinematographer with credits on major studio productions. David has an eye for lighting that transforms ordinary scenes into breathtaking visuals. He is proficient in ARRI, RED, and Sony systems.",
+    "profileImage": "https://randomuser.me/api/portraits/men/65.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Sara Nguyen",
+    "role": "Production Designer",
+    "location": "Atlanta",
+    "rating": 4.7,
+    "verified": true,
+    "bio": "Creative Production Designer specializing in period pieces and sci-fi. Sara has built sets from scratch for major streaming platforms and brings a meticulous attention to detail to every project.",
+    "profileImage": "https://randomuser.me/api/portraits/women/26.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Marcus Williams",
+    "role": "Sound Mixer",
+    "location": "New York",
+    "rating": 4.6,
+    "verified": true,
+    "bio": "Professional Sound Mixer with expertise in location sound and post-production audio. Marcus has worked on documentaries, narrative features, and major network television shows.",
+    "profileImage": "https://randomuser.me/api/portraits/men/77.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Priya Sharma",
+    "role": "Costume Designer",
+    "location": "Los Angeles",
+    "rating": 4.4,
+    "verified": true,
+    "bio": "Versatile Costume Designer with experience across genres from period dramas to contemporary thrillers. Priya has dressed talent from indie films to major blockbusters.",
+    "profileImage": "https://randomuser.me/api/portraits/women/55.jpg"
+  },
+  {
+    "id": 8,
+    "name": "James Okafor",
+    "role": "Gaffer",
+    "location": "Atlanta",
+    "rating": 4.3,
+    "verified": true,
+    "bio": "Chief Lighting Technician (Gaffer) with over 12 years of experience on film and commercial sets. James is known for his ability to quickly adapt lighting rigs to any environment.",
+    "profileImage": "https://randomuser.me/api/portraits/men/23.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Elena Rossi",
+    "role": "Script Supervisor",
+    "location": "Chicago",
+    "rating": 4.5,
+    "verified": true,
+    "bio": "Detail-oriented Script Supervisor with a reputation for zero continuity errors. Elena has worked alongside directors on sets across Europe and North America.",
+    "profileImage": "https://randomuser.me/api/portraits/women/11.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Tyler Grant",
+    "role": "Assistant Director",
+    "location": "Los Angeles",
+    "rating": 4.1,
+    "verified": true,
+    "bio": "First Assistant Director known for maintaining on-set efficiency and a positive crew atmosphere. Tyler excels at schedule management and cross-department coordination.",
+    "profileImage": "https://randomuser.me/api/portraits/men/46.jpg"
+  }
+]
